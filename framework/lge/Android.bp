@@ -1,0 +1,21 @@
+//
+// Copyright (C) 2026 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+java_library {
+    name: "com.lge",
+    installable: true,
+    product_specific: true,
+    sdk_version: "system_current",
+    srcs: ["src/**/*.java"],
+}
+
+prebuilt_etc {
+    name: "com.lge.xml",
+    product_specific: true,
+    relative_install_path: "permissions",
+    src: "com.lge.xml",
+    filename_from_src: true,
+}
