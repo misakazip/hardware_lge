@@ -81,14 +81,27 @@ public class Build {
     public static class LGUI_VERSION {
         public static final int RELEASE;
 
-        /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-        /* JADX WARN: Removed duplicated region for block: B:41:0x009a  */
         static {
-            /*
-                Method dump skipped, instruction units count: 286
-                To view this dump change 'Code comments level' option to 'DEBUG'
-            */
-            throw new UnsupportedOperationException("Method not decompiled: com.lge.os.Build.LGUI_VERSION.<clinit>():void");
+            int release = LGUI_VERSION_CODES.BASE;
+            String uiVersion = SystemProperties.get("ro.lge.lguiversion", "");
+            switch (uiVersion) {
+                case "9.0":
+                    release = LGUI_VERSION_CODES.V9_0;
+                    break;
+                case "8.0":
+                    release = LGUI_VERSION_CODES.V8_0;
+                    break;
+                case "7.2":
+                    release = LGUI_VERSION_CODES.V7_2;
+                    break;
+                case "7.1":
+                    release = LGUI_VERSION_CODES.V7_1;
+                    break;
+                default:
+                    release = LGUI_VERSION_CODES.BASE;
+                    break;
+            }
+            RELEASE = release;
         }
     }
 }

@@ -7,14 +7,12 @@
 java_library {
     name: "com.lge",
     installable: true,
-    product_specific: true,
-    sdk_version: "system_current",
+    platform_apis: true,
     srcs: ["src/**/*.java"],
 }
 
 prebuilt_etc {
     name: "com.lge.xml",
-    product_specific: true,
     relative_install_path: "permissions",
     src: "com.lge.xml",
     filename_from_src: true,

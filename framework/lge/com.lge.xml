@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <permissions>
-    <library name="com.lge" file="/product/framework/com.lge.jar"/>
+    <library name="com.lge" file="/system/framework/com.lge.jar"/>
+    <library name="com.lge.res" file="/system/framework/lge-res/lge-res.apk" />
 </permissions>
